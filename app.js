@@ -116,7 +116,7 @@
   let data = null;
   let filter = ["all", "music", "other", "shorts"].includes(params.get("filter")) ? params.get("filter") : "all";
   let query = params.get("q") || "";
-  let sort = ["default", "newest", "oldest", "title"].includes(params.get("sort")) ? params.get("sort") : "default";
+  let sort = ["newest", "oldest", "title"].includes(params.get("sort")) ? params.get("sort") : "newest";
 
   const $ = (s, root = document) => root.querySelector(s);
   const $$ = (s, root = document) => [...root.querySelectorAll(s)];
@@ -167,7 +167,7 @@
     const p = new URLSearchParams();
     if (query) p.set("q", query);
     if (filter !== "all") p.set("filter", filter);
-    if (sort !== "default") p.set("sort", sort);
+    if (sort !== "newest") p.set("sort", sort);
     if (lang === "ja") p.set("lang", "ja");
     const qs = p.toString();
     return "index.html" + (qs ? "?" + qs : "") + hash;
@@ -182,7 +182,7 @@
     const p = new URLSearchParams();
     if (query) p.set("q", query);
     if (filter !== "all") p.set("filter", filter);
-    if (sort !== "default") p.set("sort", sort);
+    if (sort !== "newest") p.set("sort", sort);
     try { sessionStorage.setItem("mat-land-catalog", p.toString()); } catch {}
   }
 
@@ -209,8 +209,8 @@
     img.alt = "";
     img.loading = eager ? "eager" : "lazy";
     img.decoding = "async";
-    img.width = 480;
-    img.height = 360;
+    img.width = 960;
+    img.height = 540;
     img.addEventListener("error", () => { img.hidden = true; });
     return img;
   }
@@ -285,7 +285,12 @@
       const p = el("span", "collage-play", "▶");
       p.setAttribute("aria-hidden", "true");
       frame.append(p);
-      a.append(frame, el("span", "collage-title", titleOf(v).replace(/\s*[-–]\s*OFFICIAL MUSIC VIDEO!?/i, "")));
+      const caption = el("span", "collage-title", titleOf(v));
+      if (titleOf(v).includes(" | ")) {
+        const parts = titleOf(v).split(" | ");
+        caption.replaceChildren(el("span", "caption-part", parts[0]), el("span", "caption-separator", " | "), el("span", "caption-part", parts.slice(1).join(" | ")));
+      }
+      a.append(frame, caption);
       return a;
     }));
     renderCatalog();
@@ -362,21 +367,6 @@
       player.controls = true;
       player.playsInline = true;
       player.preload = "metadata";
-      if (v.thumbnail && v.orientation !== "vertical" && /^https:\/\/i\.ytimg\.com\/vi\//.test(v.thumbnail)) {
-        const cover = new Image();
-        cover.crossOrigin = "anonymous";
-        cover.onload = () => {
-          if (cover.naturalWidth !== 480 || cover.naturalHeight !== 360) return;
-          try {
-            const canvas = document.createElement("canvas");
-            canvas.width = 480;
-            canvas.height = 270;
-            canvas.getContext("2d").drawImage(cover, 0, 45, 480, 270, 0, 0, 480, 270);
-            player.poster = canvas.toDataURL("image/jpeg", .92);
-          } catch {}
-        };
-        cover.src = safeUrl(v.thumbnail);
-      }
       if (v.thumbnail) player.poster = safeUrl(v.thumbnail);
       if (v.source?.url) player.src = safeUrl(v.source.url);
     }
@@ -451,7 +441,7 @@
 
     const series = v.series ? data.videos.filter(x => x.series === v.series && x.id !== v.id) : [];
     const related = [...series];
-    for (let step = 1; step < data.videos.length && related.length < 3; step++) {
+    for (let step = 1; step < data.videos.length && related.length < 2; step++) {
       const candidate = data.videos[(index + step) % data.videos.length];
       if (!related.some(x => x.id === candidate.id)) related.push(candidate);
     }
@@ -472,7 +462,7 @@
     const section = el("section", "related");
     section.append(el("h2", "", series.length ? t("series") : t("more")));
     const grid = el("div", "grid related-grid");
-    grid.append(...related.slice(0, 3).map((x, i) => card(x, i)));
+    grid.append(...related.slice(0, 2).map((x, i) => { const item=card(x,i); item.querySelector('img').loading='eager'; return item; }));
     section.append(grid);
 
     root.replaceChildren(main, pager, section);

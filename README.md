@@ -6,7 +6,7 @@ Made in Osaka
 
 ## Current preview
 
-Every video currently uses a placeholder source: a public-domain NASA sample from [NASA Orion Resource Reel](https://archive.org/details/NASA-Orion-Resource-Reel), marked as public domain on Internet Archive. Thumbnails come from M@ Land's public YouTube videos. Only public videos are listed.
+Every video currently uses a placeholder source: a public-domain NASA sample from [NASA Orion Resource Reel](https://archive.org/details/NASA-Orion-Resource-Reel), marked as public domain on Internet Archive. Thumbnails are local copies of M@ Land's public YouTube thumbnails, stored in the `thumbnails` folder. Only public videos are listed.
 
 ## Update the catalog
 
@@ -15,14 +15,14 @@ Edit `videos.json`. No build step is required.
 1. To add a video, copy an existing entry in `videos` and change its fields. Use a unique `id`. Set `category` to `music` or `other`, and `format` to `video` or `short`. Set `orientation` to `horizontal` or `vertical`.
 2. Set `source.url` to the direct Internet Archive MP4 URL and set `source.status` to `ready`. Remove the placeholder `source.note`.
 3. Optionally add `titleJa`, `description`, `descriptionJa`, `tags`, or `series`.
-4. To change the featured videos at the top, edit the three IDs in `featured`. The library displays videos in the order listed in `videos`.
-5. Remove any entry to stop showing that video.
+4. To change the featured videos at the top, edit the two IDs in `featured`. The library displays videos newest first by their `published` date.
+5. For a new video, save its thumbnail in `thumbnails` with an English filename and set `thumbnail` to that relative path, such as `thumbnails/my-video.webp`. Remove any entry and its unused thumbnail to stop showing that video.
 6. Commit and push the change. GitHub Pages publishes the root of the `main` branch.
 
 ## Launch after review
 
 1. Replace every placeholder video source and confirm playback and downloads.
-2. Replace YouTube thumbnails with copies hosted on Internet Archive so the backup site remains independent of YouTube.
+2. Confirm that every thumbnail is stored locally in this repository so the backup site does not depend on YouTube thumbnails.
 3. Set the top-level `preview` field to `false` to hide the preview banner.
 4. Remove the `noindex` robots meta tag from `index.html` and `watch.html` if the site should appear in search engines.
 5. Link to the site from App House or YouTube after the design is approved.

@@ -6,10 +6,10 @@
 <title>M@ Land Videos</title>
 <meta name="description" content="Music videos and short creative videos from M@ Land.">
 <meta name="robots" content="noindex">
-<meta name="theme-color" content="#326f59">
+<meta name="theme-color" content="#121614">
 <link rel="icon" type="image/svg+xml" href="icon.svg">
-<link rel="stylesheet" href="styles.css">
-<script src="app.js" defer></script>
+<link rel="stylesheet" href="styles.css?v=2">
+<script src="app.js?v=2" defer></script>
 </head>
 <body data-page="home">
 <a class="skip" href="#main" data-i18n="skip">Skip to content</a>
@@ -34,11 +34,13 @@
     <div class="hero-copy">
       <p class="kicker"><span class="dot" aria-hidden="true"></span><span data-i18n="kicker">The M@ Land video library</span></p>
       <h1 id="hero-title"><span>M@ Land</span><br><span class="hero-second" data-i18n="heroSecond">Videos</span></h1>
+      <div class="hero-details">
       <p class="lead" data-i18n="lead">Story songs, music videos, and short creative videos. Watch them here or download a copy to keep.</p>
       <div class="hero-actions">
         <a class="button primary" href="#catalog" data-i18n="browse">Browse all videos ↓</a>
+        <p class="bio">Made in Osaka</p>
       </div>
-      <p class="bio">Made in Osaka</p>
+      </div>
     </div>
     <div class="collage" id="collage" aria-label="Featured videos" data-i18n-aria="featured"></div>
   </section>
@@ -65,7 +67,6 @@
       <label class="sort">
         <span class="sr-only" data-i18n="sort">Sort videos</span>
         <select id="sort">
-          <option value="default" data-i18n="sortDefault">Library order</option>
           <option value="newest" data-i18n="newest">Newest first</option>
           <option value="oldest" data-i18n="oldest">Oldest first</option>
           <option value="title" data-i18n="az">Title A–Z</option>

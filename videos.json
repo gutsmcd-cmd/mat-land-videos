@@ -2,14 +2,93 @@
   "preview": true,
   "featured": [
     "zDdAmTXRHsw",
-    "oSxSwdvSYy4",
-    "imoFRAyMyCs"
+    "Rowy7VQEi7Y"
   ],
   "sample": {
     "title": "NASA Orion Resource Reel",
     "url": "https://archive.org/details/NASA-Orion-Resource-Reel"
   },
   "videos": [
+    {
+      "id": "4OA6izMyHVY",
+      "title": "I was dreamed by a love that would not let go | Dream It Back",
+      "category": "other",
+      "format": "short",
+      "orientation": "vertical",
+      "durationSeconds": 29,
+      "published": "2026-12-26",
+      "thumbnail": "thumbnails/45-i-was-dreamed-by-a-love-that-would-not-let-go-dream-it-back.webp",
+      "youtubeUrl": "https://www.youtube.com/watch?v=4OA6izMyHVY",
+      "source": {
+        "status": "placeholder",
+        "note": "PLACEHOLDER: public-domain NASA sample. Replace with this video's Internet Archive MP4.",
+        "url": "https://archive.org/download/NASA-Orion-Resource-Reel/3_8_17_CPAS_1080pH26420Mbps.mp4"
+      }
+    },
+    {
+      "id": "IIIvL26Sc9A",
+      "title": "Bait, bait, we were born as bait | Last Legends Of Earth Pt 1",
+      "category": "other",
+      "format": "short",
+      "orientation": "vertical",
+      "durationSeconds": 37,
+      "published": "2026-12-23",
+      "thumbnail": "thumbnails/46-bait-bait-we-were-born-as-bait-last-legends-of-earth-pt-1.webp",
+      "youtubeUrl": "https://www.youtube.com/watch?v=IIIvL26Sc9A",
+      "source": {
+        "status": "placeholder",
+        "note": "PLACEHOLDER: public-domain NASA sample. Replace with this video's Internet Archive MP4.",
+        "url": "https://archive.org/download/NASA-Orion-Resource-Reel/3_8_17_CPAS_1080pH26420Mbps.mp4"
+      }
+    },
+    {
+      "id": "yS132MMm-J0",
+      "title": "All this time I was the captain | Dream It Back",
+      "category": "other",
+      "format": "short",
+      "orientation": "vertical",
+      "durationSeconds": 28,
+      "published": "2026-12-20",
+      "thumbnail": "thumbnails/47-all-this-time-i-was-the-captain-dream-it-back.webp",
+      "youtubeUrl": "https://www.youtube.com/watch?v=yS132MMm-J0",
+      "source": {
+        "status": "placeholder",
+        "note": "PLACEHOLDER: public-domain NASA sample. Replace with this video's Internet Archive MP4.",
+        "url": "https://archive.org/download/NASA-Orion-Resource-Reel/3_8_17_CPAS_1080pH26420Mbps.mp4"
+      }
+    },
+    {
+      "id": "Jn2gBzAYe2M",
+      "title": "Keshar never dies | The Veins of Elara (music video clip)",
+      "category": "other",
+      "format": "short",
+      "orientation": "vertical",
+      "durationSeconds": 37,
+      "published": "2026-12-17",
+      "thumbnail": "thumbnails/48-keshar-never-dies-the-veins-of-elara-music-video-clip.webp",
+      "youtubeUrl": "https://www.youtube.com/watch?v=Jn2gBzAYe2M",
+      "source": {
+        "status": "placeholder",
+        "note": "PLACEHOLDER: public-domain NASA sample. Replace with this video's Internet Archive MP4.",
+        "url": "https://archive.org/download/NASA-Orion-Resource-Reel/3_8_17_CPAS_1080pH26420Mbps.mp4"
+      }
+    },
+    {
+      "id": "ziw6oRWFbvo",
+      "title": "\"We only had to become you.\" | The Veins of Elara (music video clip)",
+      "category": "other",
+      "format": "short",
+      "orientation": "vertical",
+      "durationSeconds": 38,
+      "published": "2026-12-14",
+      "thumbnail": "thumbnails/49-we-only-had-to-become-you-the-veins-of-elara-music-video-clip.webp",
+      "youtubeUrl": "https://www.youtube.com/watch?v=ziw6oRWFbvo",
+      "source": {
+        "status": "placeholder",
+        "note": "PLACEHOLDER: public-domain NASA sample. Replace with this video's Internet Archive MP4.",
+        "url": "https://archive.org/download/NASA-Orion-Resource-Reel/3_8_17_CPAS_1080pH26420Mbps.mp4"
+      }
+    },
     {
       "id": "InCDp7S7W4I",
       "title": "Roots And Wings - OFFICIAL MUSIC VIDEO",
@@ -18,7 +97,7 @@
       "orientation": "horizontal",
       "durationSeconds": 284,
       "published": "2026-12-11",
-      "thumbnail": "https://i.ytimg.com/vi/InCDp7S7W4I/hqdefault.jpg",
+      "thumbnail": "thumbnails/01-roots-and-wings-official-music-video.webp",
       "youtubeUrl": "https://www.youtube.com/watch?v=InCDp7S7W4I",
       "source": {
         "status": "placeholder",
@@ -34,7 +113,7 @@
       "orientation": "horizontal",
       "durationSeconds": 186,
       "published": "2026-12-11",
-      "thumbnail": "https://i.ytimg.com/vi/SONyD57OeBM/hqdefault.jpg",
+      "thumbnail": "thumbnails/02-glorious-pizza-official-music-video.webp",
       "youtubeUrl": "https://www.youtube.com/watch?v=SONyD57OeBM",
       "source": {
         "status": "placeholder",
@@ -50,8 +129,24 @@
       "orientation": "horizontal",
       "durationSeconds": 70,
       "published": "2026-12-11",
-      "thumbnail": "https://i.ytimg.com/vi/gO15qNjAiRc/hqdefault.jpg",
+      "thumbnail": "thumbnails/03-m-land-story-songs-and-music-videos-channel-trailer.webp",
       "youtubeUrl": "https://www.youtube.com/watch?v=gO15qNjAiRc",
+      "source": {
+        "status": "placeholder",
+        "note": "PLACEHOLDER: public-domain NASA sample. Replace with this video's Internet Archive MP4.",
+        "url": "https://archive.org/download/NASA-Orion-Resource-Reel/3_8_17_CPAS_1080pH26420Mbps.mp4"
+      }
+    },
+    {
+      "id": "42a6wCU2V5s",
+      "title": "The Sun burned out... | Last Legends Of Earth Pt 1: Born As Bait",
+      "category": "other",
+      "format": "short",
+      "orientation": "vertical",
+      "durationSeconds": 32,
+      "published": "2026-12-11",
+      "thumbnail": "thumbnails/50-the-sun-burned-out-last-legends-of-earth-pt-1-born-as-bait.webp",
+      "youtubeUrl": "https://www.youtube.com/watch?v=42a6wCU2V5s",
       "source": {
         "status": "placeholder",
         "note": "PLACEHOLDER: public-domain NASA sample. Replace with this video's Internet Archive MP4.",
@@ -66,7 +161,7 @@
       "orientation": "horizontal",
       "durationSeconds": 296,
       "published": "2026-12-10",
-      "thumbnail": "https://i.ytimg.com/vi/zDdAmTXRHsw/hqdefault.jpg",
+      "thumbnail": "thumbnails/04-dream-it-back-official-music-video.webp",
       "youtubeUrl": "https://www.youtube.com/watch?v=zDdAmTXRHsw",
       "source": {
         "status": "placeholder",
@@ -82,7 +177,7 @@
       "orientation": "horizontal",
       "durationSeconds": 213,
       "published": "2026-12-07",
-      "thumbnail": "https://i.ytimg.com/vi/oSxSwdvSYy4/hqdefault.jpg",
+      "thumbnail": "thumbnails/05-monsters-in-the-walls-official-music-video.webp",
       "youtubeUrl": "https://www.youtube.com/watch?v=oSxSwdvSYy4",
       "source": {
         "status": "placeholder",
@@ -98,7 +193,7 @@
       "orientation": "horizontal",
       "durationSeconds": 260,
       "published": "2026-12-06",
-      "thumbnail": "https://i.ytimg.com/vi/KJR0HFRUsSM/hqdefault.jpg",
+      "thumbnail": "thumbnails/06-a-homage-to-the-last-legends-of-earth-pt-4-we-are-dreaming-each-other-of.webp",
       "youtubeUrl": "https://www.youtube.com/watch?v=KJR0HFRUsSM",
       "source": {
         "status": "placeholder",
@@ -115,7 +210,7 @@
       "orientation": "horizontal",
       "durationSeconds": 246,
       "published": "2026-12-05",
-      "thumbnail": "https://i.ytimg.com/vi/MPZRPCkFSm8/hqdefault.jpg",
+      "thumbnail": "thumbnails/07-a-homage-to-the-last-legends-of-earth-pt-3-kakta-official-music-video.webp",
       "youtubeUrl": "https://www.youtube.com/watch?v=MPZRPCkFSm8",
       "source": {
         "status": "placeholder",
@@ -132,7 +227,7 @@
       "orientation": "horizontal",
       "durationSeconds": 237,
       "published": "2026-12-05",
-      "thumbnail": "https://i.ytimg.com/vi/ty8AQalmH_w/hqdefault.jpg",
+      "thumbnail": "thumbnails/08-a-homage-to-the-last-legends-of-earth-pt-2-feed-on-pain-official-music-v.webp",
       "youtubeUrl": "https://www.youtube.com/watch?v=ty8AQalmH_w",
       "source": {
         "status": "placeholder",
@@ -149,7 +244,7 @@
       "orientation": "horizontal",
       "durationSeconds": 272,
       "published": "2026-12-05",
-      "thumbnail": "https://i.ytimg.com/vi/KgthdIqTLAg/hqdefault.jpg",
+      "thumbnail": "thumbnails/09-a-homage-to-the-last-legends-of-earth-pt-1-born-as-bait-official-music-v.webp",
       "youtubeUrl": "https://www.youtube.com/watch?v=KgthdIqTLAg",
       "source": {
         "status": "placeholder",
@@ -166,7 +261,7 @@
       "orientation": "horizontal",
       "durationSeconds": 223,
       "published": "2026-12-05",
-      "thumbnail": "https://i.ytimg.com/vi/HSBpouRoX_k/hqdefault.jpg",
+      "thumbnail": "thumbnails/10-we-will-be-borg-official-music-video.webp",
       "youtubeUrl": "https://www.youtube.com/watch?v=HSBpouRoX_k",
       "source": {
         "status": "placeholder",
@@ -182,7 +277,7 @@
       "orientation": "horizontal",
       "durationSeconds": 299,
       "published": "2026-12-04",
-      "thumbnail": "https://i.ytimg.com/vi/imoFRAyMyCs/hqdefault.jpg",
+      "thumbnail": "thumbnails/11-bot-family-sitcom-episode-4-the-quiet-hours.webp",
       "youtubeUrl": "https://www.youtube.com/watch?v=imoFRAyMyCs",
       "source": {
         "status": "placeholder",
@@ -199,7 +294,7 @@
       "orientation": "horizontal",
       "durationSeconds": 256,
       "published": "2026-12-04",
-      "thumbnail": "https://i.ytimg.com/vi/GXbyxzNgdng/hqdefault.jpg",
+      "thumbnail": "thumbnails/12-i-got-me-official-music-video.webp",
       "youtubeUrl": "https://www.youtube.com/watch?v=GXbyxzNgdng",
       "source": {
         "status": "placeholder",
@@ -215,7 +310,7 @@
       "orientation": "horizontal",
       "durationSeconds": 457,
       "published": "2026-12-04",
-      "thumbnail": "https://i.ytimg.com/vi/Wofj3XJeXvo/hqdefault.jpg",
+      "thumbnail": "thumbnails/13-nobody-comes-home-official-music-video.webp",
       "youtubeUrl": "https://www.youtube.com/watch?v=Wofj3XJeXvo",
       "source": {
         "status": "placeholder",
@@ -231,7 +326,7 @@
       "orientation": "horizontal",
       "durationSeconds": 467,
       "published": "2026-12-04",
-      "thumbnail": "https://i.ytimg.com/vi/FxMlqsb5Ibw/hqdefault.jpg",
+      "thumbnail": "thumbnails/14-night-school-official-music-video.webp",
       "youtubeUrl": "https://www.youtube.com/watch?v=FxMlqsb5Ibw",
       "source": {
         "status": "placeholder",
@@ -247,7 +342,7 @@
       "orientation": "horizontal",
       "durationSeconds": 231,
       "published": "2026-12-03",
-      "thumbnail": "https://i.ytimg.com/vi/Rowy7VQEi7Y/hqdefault.jpg",
+      "thumbnail": "thumbnails/15-harami-chan-number-one-official-music-video.webp",
       "youtubeUrl": "https://www.youtube.com/watch?v=Rowy7VQEi7Y",
       "source": {
         "status": "placeholder",
@@ -263,7 +358,7 @@
       "orientation": "horizontal",
       "durationSeconds": 227,
       "published": "2026-11-30",
-      "thumbnail": "https://i.ytimg.com/vi/USUkQvUDbjc/hqdefault.jpg",
+      "thumbnail": "thumbnails/16-it-came-true-official-music-video.webp",
       "youtubeUrl": "https://www.youtube.com/watch?v=USUkQvUDbjc",
       "source": {
         "status": "placeholder",
@@ -279,7 +374,7 @@
       "orientation": "horizontal",
       "durationSeconds": 188,
       "published": "2026-11-29",
-      "thumbnail": "https://i.ytimg.com/vi/-Zy1vvNOac8/hqdefault.jpg",
+      "thumbnail": "thumbnails/17-hedwig-ruins-christmas-almost-a-soft-toy-christmas-rap-official-music-vi.webp",
       "youtubeUrl": "https://www.youtube.com/watch?v=-Zy1vvNOac8",
       "source": {
         "status": "placeholder",
@@ -295,7 +390,7 @@
       "orientation": "horizontal",
       "durationSeconds": 286,
       "published": "2026-11-22",
-      "thumbnail": "https://i.ytimg.com/vi/8gM-GWeHRnk/hqdefault.jpg",
+      "thumbnail": "thumbnails/18-roots-and-wings-v2.webp",
       "youtubeUrl": "https://www.youtube.com/watch?v=8gM-GWeHRnk",
       "source": {
         "status": "placeholder",
@@ -311,7 +406,7 @@
       "orientation": "horizontal",
       "durationSeconds": 271,
       "published": "2026-11-22",
-      "thumbnail": "https://i.ytimg.com/vi/sGz9hIKz9YY/hqdefault.jpg",
+      "thumbnail": "thumbnails/19-roots-and-wings-v1.webp",
       "youtubeUrl": "https://www.youtube.com/watch?v=sGz9hIKz9YY",
       "source": {
         "status": "placeholder",
@@ -327,7 +422,7 @@
       "orientation": "horizontal",
       "durationSeconds": 255,
       "published": "2026-11-19",
-      "thumbnail": "https://i.ytimg.com/vi/JJVYQOnhqKA/hqdefault.jpg",
+      "thumbnail": "thumbnails/20-burn-the-map-official-music-video.webp",
       "youtubeUrl": "https://www.youtube.com/watch?v=JJVYQOnhqKA",
       "source": {
         "status": "placeholder",
@@ -343,7 +438,7 @@
       "orientation": "horizontal",
       "durationSeconds": 607,
       "published": "2026-11-18",
-      "thumbnail": "https://i.ytimg.com/vi/a7uoEIOecf0/hqdefault.jpg",
+      "thumbnail": "thumbnails/21-the-chill-ogy-official-music-video.webp",
       "youtubeUrl": "https://www.youtube.com/watch?v=a7uoEIOecf0",
       "source": {
         "status": "placeholder",
@@ -359,7 +454,7 @@
       "orientation": "vertical",
       "durationSeconds": 186,
       "published": "2026-11-18",
-      "thumbnail": "https://i.ytimg.com/vi/u7gin0OKJ7Y/hqdefault.jpg",
+      "thumbnail": "thumbnails/22-glorious-pizza.webp",
       "youtubeUrl": "https://www.youtube.com/watch?v=u7gin0OKJ7Y",
       "source": {
         "status": "placeholder",
@@ -375,7 +470,7 @@
       "orientation": "horizontal",
       "durationSeconds": 286,
       "published": "2026-11-18",
-      "thumbnail": "https://i.ytimg.com/vi/v8BYEO6QHCY/hqdefault.jpg",
+      "thumbnail": "thumbnails/23-still-breathing-official-music-video.webp",
       "youtubeUrl": "https://www.youtube.com/watch?v=v8BYEO6QHCY",
       "source": {
         "status": "placeholder",
@@ -391,7 +486,7 @@
       "orientation": "horizontal",
       "durationSeconds": 298,
       "published": "2026-11-11",
-      "thumbnail": "https://i.ytimg.com/vi/tspOAN8ClZg/hqdefault.jpg",
+      "thumbnail": "thumbnails/24-the-veins-of-elara-official-music-video.webp",
       "youtubeUrl": "https://www.youtube.com/watch?v=tspOAN8ClZg",
       "source": {
         "status": "placeholder",
@@ -407,7 +502,7 @@
       "orientation": "horizontal",
       "durationSeconds": 179,
       "published": "2026-11-09",
-      "thumbnail": "https://i.ytimg.com/vi/K9HuvmTn0Ek/hqdefault.jpg",
+      "thumbnail": "thumbnails/25-the-bot-family-theme-song-extended-official-music-video.webp",
       "youtubeUrl": "https://www.youtube.com/watch?v=K9HuvmTn0Ek",
       "source": {
         "status": "placeholder",
@@ -423,7 +518,7 @@
       "orientation": "horizontal",
       "durationSeconds": 193,
       "published": "2026-11-07",
-      "thumbnail": "https://i.ytimg.com/vi/sI7sGiz2El0/hqdefault.jpg",
+      "thumbnail": "thumbnails/26-miss-you-love-you-mwah-version-3.webp",
       "youtubeUrl": "https://www.youtube.com/watch?v=sI7sGiz2El0",
       "source": {
         "status": "placeholder",
@@ -439,7 +534,7 @@
       "orientation": "horizontal",
       "durationSeconds": 175,
       "published": "2026-11-07",
-      "thumbnail": "https://i.ytimg.com/vi/J6SsTKsWFSg/hqdefault.jpg",
+      "thumbnail": "thumbnails/27-miss-you-love-you-mwah-version-2.webp",
       "youtubeUrl": "https://www.youtube.com/watch?v=J6SsTKsWFSg",
       "source": {
         "status": "placeholder",
@@ -455,7 +550,7 @@
       "orientation": "horizontal",
       "durationSeconds": 192,
       "published": "2026-11-07",
-      "thumbnail": "https://i.ytimg.com/vi/i4xeRi3gxFw/hqdefault.jpg",
+      "thumbnail": "thumbnails/28-eighty-six-billion-stars-official-music-video.webp",
       "youtubeUrl": "https://www.youtube.com/watch?v=i4xeRi3gxFw",
       "source": {
         "status": "placeholder",
@@ -471,7 +566,7 @@
       "orientation": "horizontal",
       "durationSeconds": 237,
       "published": "2026-11-07",
-      "thumbnail": "https://i.ytimg.com/vi/XKzgzY8Wi1E/hqdefault.jpg",
+      "thumbnail": "thumbnails/29-red-light-teal-light-official-music-video.webp",
       "youtubeUrl": "https://www.youtube.com/watch?v=XKzgzY8Wi1E",
       "source": {
         "status": "placeholder",
@@ -487,7 +582,7 @@
       "orientation": "horizontal",
       "durationSeconds": 264,
       "published": "2026-11-07",
-      "thumbnail": "https://i.ytimg.com/vi/qk8CvBfBiLw/hqdefault.jpg",
+      "thumbnail": "thumbnails/30-rewind-official-music-video.webp",
       "youtubeUrl": "https://www.youtube.com/watch?v=qk8CvBfBiLw",
       "source": {
         "status": "placeholder",
@@ -503,7 +598,7 @@
       "orientation": "horizontal",
       "durationSeconds": 235,
       "published": "2026-11-07",
-      "thumbnail": "https://i.ytimg.com/vi/MUeDv6aYs88/hqdefault.jpg",
+      "thumbnail": "thumbnails/31-is-it-a-transformer-official-music-video.webp",
       "youtubeUrl": "https://www.youtube.com/watch?v=MUeDv6aYs88",
       "source": {
         "status": "placeholder",
@@ -519,7 +614,7 @@
       "orientation": "horizontal",
       "durationSeconds": 126,
       "published": "2026-11-07",
-      "thumbnail": "https://i.ytimg.com/vi/x8-wiqVTCVU/hqdefault.jpg",
+      "thumbnail": "thumbnails/32-miss-you-love-you-mwah-v1-official-music-video.webp",
       "youtubeUrl": "https://www.youtube.com/watch?v=x8-wiqVTCVU",
       "source": {
         "status": "placeholder",
@@ -535,7 +630,7 @@
       "orientation": "horizontal",
       "durationSeconds": 182,
       "published": "2026-11-07",
-      "thumbnail": "https://i.ytimg.com/vi/ze-DHY9A5-c/hqdefault.jpg",
+      "thumbnail": "thumbnails/33-one-little-domino.webp",
       "youtubeUrl": "https://www.youtube.com/watch?v=ze-DHY9A5-c",
       "source": {
         "status": "placeholder",
@@ -550,8 +645,8 @@
       "format": "video",
       "orientation": "horizontal",
       "durationSeconds": 292,
-      "published": null,
-      "thumbnail": "https://i.ytimg.com/vi/rIp0OSkOABA/hqdefault.jpg",
+      "published": "2026-11-06",
+      "thumbnail": "thumbnails/34-bot-family-sitcom-episode-3-reply-all.webp",
       "youtubeUrl": "https://www.youtube.com/watch?v=rIp0OSkOABA",
       "source": {
         "status": "placeholder",
@@ -568,7 +663,7 @@
       "orientation": "horizontal",
       "durationSeconds": 271,
       "published": "2026-11-03",
-      "thumbnail": "https://i.ytimg.com/vi/F81q7Ia8Re0/hqdefault.jpg",
+      "thumbnail": "thumbnails/35-bot-family-sitcom-episode-2-say-cheese.webp",
       "youtubeUrl": "https://www.youtube.com/watch?v=F81q7Ia8Re0",
       "source": {
         "status": "placeholder",
@@ -585,7 +680,7 @@
       "orientation": "horizontal",
       "durationSeconds": 314,
       "published": "2026-10-24",
-      "thumbnail": "https://i.ytimg.com/vi/xgr0QFAMVQQ/hqdefault.jpg",
+      "thumbnail": "thumbnails/36-bot-family-sitcom-episode-1-ninety-three-percent.webp",
       "youtubeUrl": "https://www.youtube.com/watch?v=xgr0QFAMVQQ",
       "source": {
         "status": "placeholder",
@@ -602,7 +697,7 @@
       "orientation": "horizontal",
       "durationSeconds": 149,
       "published": "2026-10-17",
-      "thumbnail": "https://i.ytimg.com/vi/_FTMhHkw0Oo/hqdefault.jpg",
+      "thumbnail": "thumbnails/37-the-slowest-nerve-ai-short-film-flick-ai-film-festival.webp",
       "youtubeUrl": "https://www.youtube.com/watch?v=_FTMhHkw0Oo",
       "source": {
         "status": "placeholder",
@@ -618,7 +713,7 @@
       "orientation": "horizontal",
       "durationSeconds": 702,
       "published": "2026-10-07",
-      "thumbnail": "https://i.ytimg.com/vi/4Va8Bd3mWnw/hqdefault.jpg",
+      "thumbnail": "thumbnails/38-the-hugging-face-attack-the-complete-story.webp",
       "youtubeUrl": "https://www.youtube.com/watch?v=4Va8Bd3mWnw",
       "source": {
         "status": "placeholder",
@@ -634,7 +729,7 @@
       "orientation": "horizontal",
       "durationSeconds": 445,
       "published": "2026-10-04",
-      "thumbnail": "https://i.ytimg.com/vi/MSKhL4KTNlQ/hqdefault.jpg",
+      "thumbnail": "thumbnails/39-oct-15-a-real-transformer.webp",
       "youtubeUrl": "https://www.youtube.com/watch?v=MSKhL4KTNlQ",
       "source": {
         "status": "placeholder",
@@ -650,168 +745,8 @@
       "orientation": "horizontal",
       "durationSeconds": 921,
       "published": "2022-03-06",
-      "thumbnail": "https://i.ytimg.com/vi/Stph-is1apw/hqdefault.jpg",
+      "thumbnail": "thumbnails/40-reddit-question-what-is-a-safety-tip-everyone-should-know-about.webp",
       "youtubeUrl": "https://www.youtube.com/watch?v=Stph-is1apw",
-      "source": {
-        "status": "placeholder",
-        "note": "PLACEHOLDER: public-domain NASA sample. Replace with this video's Internet Archive MP4.",
-        "url": "https://archive.org/download/NASA-Orion-Resource-Reel/3_8_17_CPAS_1080pH26420Mbps.mp4"
-      }
-    },
-    {
-      "id": "5HJyA-ufr0U",
-      "title": "Channel Trailer",
-      "category": "other",
-      "format": "video",
-      "orientation": "horizontal",
-      "durationSeconds": 83,
-      "published": "2022-01-25",
-      "thumbnail": "https://i.ytimg.com/vi/5HJyA-ufr0U/hqdefault.jpg",
-      "youtubeUrl": "https://www.youtube.com/watch?v=5HJyA-ufr0U",
-      "source": {
-        "status": "placeholder",
-        "note": "PLACEHOLDER: public-domain NASA sample. Replace with this video's Internet Archive MP4.",
-        "url": "https://archive.org/download/NASA-Orion-Resource-Reel/3_8_17_CPAS_1080pH26420Mbps.mp4"
-      }
-    },
-    {
-      "id": "tQ37OrAqnGY",
-      "title": "How to auto translate subtitles in Youtube",
-      "category": "other",
-      "format": "video",
-      "orientation": "horizontal",
-      "durationSeconds": 96,
-      "published": "2022-01-22",
-      "thumbnail": "https://i.ytimg.com/vi/tQ37OrAqnGY/hqdefault.jpg",
-      "youtubeUrl": "https://www.youtube.com/watch?v=tQ37OrAqnGY",
-      "source": {
-        "status": "placeholder",
-        "note": "PLACEHOLDER: public-domain NASA sample. Replace with this video's Internet Archive MP4.",
-        "url": "https://archive.org/download/NASA-Orion-Resource-Reel/3_8_17_CPAS_1080pH26420Mbps.mp4"
-      }
-    },
-    {
-      "id": "rhqtlIc-u7E",
-      "title": "A Mostly Successful First Vlog In My Own Most Humble Opinion",
-      "category": "other",
-      "format": "video",
-      "orientation": "horizontal",
-      "durationSeconds": 115,
-      "published": "2017-06-10",
-      "thumbnail": "https://i.ytimg.com/vi/rhqtlIc-u7E/hqdefault.jpg",
-      "youtubeUrl": "https://www.youtube.com/watch?v=rhqtlIc-u7E",
-      "source": {
-        "status": "placeholder",
-        "note": "PLACEHOLDER: public-domain NASA sample. Replace with this video's Internet Archive MP4.",
-        "url": "https://archive.org/download/NASA-Orion-Resource-Reel/3_8_17_CPAS_1080pH26420Mbps.mp4"
-      }
-    },
-    {
-      "id": "03t7lIw54fc",
-      "title": "Basic Ubuntu-Windows Dual Boot Installation Procedure",
-      "category": "other",
-      "format": "video",
-      "orientation": "horizontal",
-      "durationSeconds": 686,
-      "published": "2017-03-04",
-      "thumbnail": "https://i.ytimg.com/vi/03t7lIw54fc/hqdefault.jpg",
-      "youtubeUrl": "https://www.youtube.com/watch?v=03t7lIw54fc",
-      "source": {
-        "status": "placeholder",
-        "note": "PLACEHOLDER: public-domain NASA sample. Replace with this video's Internet Archive MP4.",
-        "url": "https://archive.org/download/NASA-Orion-Resource-Reel/3_8_17_CPAS_1080pH26420Mbps.mp4"
-      }
-    },
-    {
-      "id": "4OA6izMyHVY",
-      "title": "I was dreamed by a love that would not let go | Dream It Back",
-      "category": "other",
-      "format": "short",
-      "orientation": "vertical",
-      "durationSeconds": 29,
-      "published": "2026-12-26",
-      "thumbnail": "https://i.ytimg.com/vi/4OA6izMyHVY/hqdefault.jpg",
-      "youtubeUrl": "https://www.youtube.com/watch?v=4OA6izMyHVY",
-      "source": {
-        "status": "placeholder",
-        "note": "PLACEHOLDER: public-domain NASA sample. Replace with this video's Internet Archive MP4.",
-        "url": "https://archive.org/download/NASA-Orion-Resource-Reel/3_8_17_CPAS_1080pH26420Mbps.mp4"
-      }
-    },
-    {
-      "id": "IIIvL26Sc9A",
-      "title": "Bait, bait, we were born as bait | Last Legends Of Earth Pt 1",
-      "category": "other",
-      "format": "short",
-      "orientation": "vertical",
-      "durationSeconds": 37,
-      "published": "2026-12-23",
-      "thumbnail": "https://i.ytimg.com/vi/IIIvL26Sc9A/hqdefault.jpg",
-      "youtubeUrl": "https://www.youtube.com/watch?v=IIIvL26Sc9A",
-      "source": {
-        "status": "placeholder",
-        "note": "PLACEHOLDER: public-domain NASA sample. Replace with this video's Internet Archive MP4.",
-        "url": "https://archive.org/download/NASA-Orion-Resource-Reel/3_8_17_CPAS_1080pH26420Mbps.mp4"
-      }
-    },
-    {
-      "id": "yS132MMm-J0",
-      "title": "All this time I was the captain | Dream It Back",
-      "category": "other",
-      "format": "short",
-      "orientation": "vertical",
-      "durationSeconds": 28,
-      "published": "2026-12-20",
-      "thumbnail": "https://i.ytimg.com/vi/yS132MMm-J0/hqdefault.jpg",
-      "youtubeUrl": "https://www.youtube.com/watch?v=yS132MMm-J0",
-      "source": {
-        "status": "placeholder",
-        "note": "PLACEHOLDER: public-domain NASA sample. Replace with this video's Internet Archive MP4.",
-        "url": "https://archive.org/download/NASA-Orion-Resource-Reel/3_8_17_CPAS_1080pH26420Mbps.mp4"
-      }
-    },
-    {
-      "id": "Jn2gBzAYe2M",
-      "title": "Keshar never dies | The Veins of Elara (music video clip)",
-      "category": "other",
-      "format": "short",
-      "orientation": "vertical",
-      "durationSeconds": 37,
-      "published": "2026-12-17",
-      "thumbnail": "https://i.ytimg.com/vi/Jn2gBzAYe2M/hqdefault.jpg",
-      "youtubeUrl": "https://www.youtube.com/watch?v=Jn2gBzAYe2M",
-      "source": {
-        "status": "placeholder",
-        "note": "PLACEHOLDER: public-domain NASA sample. Replace with this video's Internet Archive MP4.",
-        "url": "https://archive.org/download/NASA-Orion-Resource-Reel/3_8_17_CPAS_1080pH26420Mbps.mp4"
-      }
-    },
-    {
-      "id": "ziw6oRWFbvo",
-      "title": "\"We only had to become you.\" | The Veins of Elara (music video clip)",
-      "category": "other",
-      "format": "short",
-      "orientation": "vertical",
-      "durationSeconds": 38,
-      "published": "2026-12-14",
-      "thumbnail": "https://i.ytimg.com/vi/ziw6oRWFbvo/hqdefault.jpg",
-      "youtubeUrl": "https://www.youtube.com/watch?v=ziw6oRWFbvo",
-      "source": {
-        "status": "placeholder",
-        "note": "PLACEHOLDER: public-domain NASA sample. Replace with this video's Internet Archive MP4.",
-        "url": "https://archive.org/download/NASA-Orion-Resource-Reel/3_8_17_CPAS_1080pH26420Mbps.mp4"
-      }
-    },
-    {
-      "id": "42a6wCU2V5s",
-      "title": "The Sun burned out... | Last Legends Of Earth Pt 1: Born As Bait",
-      "category": "other",
-      "format": "short",
-      "orientation": "vertical",
-      "durationSeconds": 32,
-      "published": "2026-12-11",
-      "thumbnail": "https://i.ytimg.com/vi/42a6wCU2V5s/hqdefault.jpg",
-      "youtubeUrl": "https://www.youtube.com/watch?v=42a6wCU2V5s",
       "source": {
         "status": "placeholder",
         "note": "PLACEHOLDER: public-domain NASA sample. Replace with this video's Internet Archive MP4.",
@@ -826,7 +761,7 @@
       "orientation": "vertical",
       "durationSeconds": 15,
       "published": "2022-02-05",
-      "thumbnail": "https://i.ytimg.com/vi/iHeFlW28ObA/hqdefault.jpg",
+      "thumbnail": "thumbnails/51-sinday-shorts.webp",
       "youtubeUrl": "https://www.youtube.com/watch?v=iHeFlW28ObA",
       "source": {
         "status": "placeholder",
@@ -842,8 +777,24 @@
       "orientation": "vertical",
       "durationSeconds": 19,
       "published": "2022-01-30",
-      "thumbnail": "https://i.ytimg.com/vi/rOnMe_HDkvE/hqdefault.jpg",
+      "thumbnail": "thumbnails/52-conutry-road-shorts.webp",
       "youtubeUrl": "https://www.youtube.com/watch?v=rOnMe_HDkvE",
+      "source": {
+        "status": "placeholder",
+        "note": "PLACEHOLDER: public-domain NASA sample. Replace with this video's Internet Archive MP4.",
+        "url": "https://archive.org/download/NASA-Orion-Resource-Reel/3_8_17_CPAS_1080pH26420Mbps.mp4"
+      }
+    },
+    {
+      "id": "5HJyA-ufr0U",
+      "title": "Channel Trailer",
+      "category": "other",
+      "format": "video",
+      "orientation": "horizontal",
+      "durationSeconds": 83,
+      "published": "2022-01-25",
+      "thumbnail": "thumbnails/41-channel-trailer.webp",
+      "youtubeUrl": "https://www.youtube.com/watch?v=5HJyA-ufr0U",
       "source": {
         "status": "placeholder",
         "note": "PLACEHOLDER: public-domain NASA sample. Replace with this video's Internet Archive MP4.",
@@ -858,7 +809,7 @@
       "orientation": "vertical",
       "durationSeconds": 25,
       "published": "2022-01-25",
-      "thumbnail": "https://i.ytimg.com/vi/qMtBnl2a24g/hqdefault.jpg",
+      "thumbnail": "thumbnails/53-charcoal-toothpaste-shorts.webp",
       "youtubeUrl": "https://www.youtube.com/watch?v=qMtBnl2a24g",
       "source": {
         "status": "placeholder",
@@ -874,8 +825,24 @@
       "orientation": "vertical",
       "durationSeconds": 15,
       "published": "2022-01-25",
-      "thumbnail": "https://i.ytimg.com/vi/5B_jmyKuGIU/hqdefault.jpg",
+      "thumbnail": "thumbnails/54-jokey-joke-time-shorts.webp",
       "youtubeUrl": "https://www.youtube.com/watch?v=5B_jmyKuGIU",
+      "source": {
+        "status": "placeholder",
+        "note": "PLACEHOLDER: public-domain NASA sample. Replace with this video's Internet Archive MP4.",
+        "url": "https://archive.org/download/NASA-Orion-Resource-Reel/3_8_17_CPAS_1080pH26420Mbps.mp4"
+      }
+    },
+    {
+      "id": "tQ37OrAqnGY",
+      "title": "How to auto translate subtitles in Youtube",
+      "category": "other",
+      "format": "video",
+      "orientation": "horizontal",
+      "durationSeconds": 96,
+      "published": "2022-01-22",
+      "thumbnail": "thumbnails/42-how-to-auto-translate-subtitles-in-youtube.webp",
+      "youtubeUrl": "https://www.youtube.com/watch?v=tQ37OrAqnGY",
       "source": {
         "status": "placeholder",
         "note": "PLACEHOLDER: public-domain NASA sample. Replace with this video's Internet Archive MP4.",
@@ -890,7 +857,7 @@
       "orientation": "vertical",
       "durationSeconds": 41,
       "published": "2022-01-22",
-      "thumbnail": "https://i.ytimg.com/vi/rQsvF7mq6iU/hqdefault.jpg",
+      "thumbnail": "thumbnails/55-adult-going-through-tunnel-shorts.webp",
       "youtubeUrl": "https://www.youtube.com/watch?v=rQsvF7mq6iU",
       "source": {
         "status": "placeholder",
@@ -906,8 +873,40 @@
       "orientation": "vertical",
       "durationSeconds": 38,
       "published": "2022-01-17",
-      "thumbnail": "https://i.ytimg.com/vi/wVZA0D5k2xY/hqdefault.jpg",
+      "thumbnail": "thumbnails/56-shortshort-shortshort-shorts-shorts.webp",
       "youtubeUrl": "https://www.youtube.com/watch?v=wVZA0D5k2xY",
+      "source": {
+        "status": "placeholder",
+        "note": "PLACEHOLDER: public-domain NASA sample. Replace with this video's Internet Archive MP4.",
+        "url": "https://archive.org/download/NASA-Orion-Resource-Reel/3_8_17_CPAS_1080pH26420Mbps.mp4"
+      }
+    },
+    {
+      "id": "rhqtlIc-u7E",
+      "title": "A Mostly Successful First Vlog In My Own Most Humble Opinion",
+      "category": "other",
+      "format": "video",
+      "orientation": "horizontal",
+      "durationSeconds": 115,
+      "published": "2017-06-10",
+      "thumbnail": "thumbnails/43-a-mostly-successful-first-vlog-in-my-own-most-humble-opinion.webp",
+      "youtubeUrl": "https://www.youtube.com/watch?v=rhqtlIc-u7E",
+      "source": {
+        "status": "placeholder",
+        "note": "PLACEHOLDER: public-domain NASA sample. Replace with this video's Internet Archive MP4.",
+        "url": "https://archive.org/download/NASA-Orion-Resource-Reel/3_8_17_CPAS_1080pH26420Mbps.mp4"
+      }
+    },
+    {
+      "id": "03t7lIw54fc",
+      "title": "Basic Ubuntu-Windows Dual Boot Installation Procedure",
+      "category": "other",
+      "format": "video",
+      "orientation": "horizontal",
+      "durationSeconds": 686,
+      "published": "2017-03-04",
+      "thumbnail": "thumbnails/44-basic-ubuntu-windows-dual-boot-installation-procedure.webp",
+      "youtubeUrl": "https://www.youtube.com/watch?v=03t7lIw54fc",
       "source": {
         "status": "placeholder",
         "note": "PLACEHOLDER: public-domain NASA sample. Replace with this video's Internet Archive MP4.",
@@ -922,7 +921,7 @@
       "orientation": "vertical",
       "durationSeconds": 15,
       "published": "2013-04-01",
-      "thumbnail": "https://i.ytimg.com/vi/CKfbqfExqC0/hqdefault.jpg",
+      "thumbnail": "thumbnails/57-me-drink-orange-juice-backwards-shorts.webp",
       "youtubeUrl": "https://www.youtube.com/watch?v=CKfbqfExqC0",
       "source": {
         "status": "placeholder",
@@ -932,4 +931,3 @@
     }
   ]
 }
-
