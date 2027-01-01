@@ -1,7 +1,7 @@
 // Change the site name on the next line. It updates the home page, watch page,
 // header, footer, and browser titles in both English and Japanese.
 window.SITE_CONFIG = {
-  name: "M@ Land Videos",
+  name: "M@ Land Cinema",
   trailerYouTubeId: "gO15qNjAiRc",
   trailerThumbnail: "thumbnails/03-m-land-story-songs-and-music-videos-channel-trailer.webp",
   links: [
