@@ -1,9 +1,5 @@
 {
   "preview": true,
-  "featured": [
-    "zDdAmTXRHsw",
-    "Rowy7VQEi7Y"
-  ],
   "sample": {
     "title": "NASA Orion Resource Reel",
     "url": "https://archive.org/details/NASA-Orion-Resource-Reel"
@@ -17,7 +13,7 @@
       "orientation": "vertical",
       "durationSeconds": 29,
       "published": "2026-12-26",
-      "thumbnail": "thumbnails/45-i-was-dreamed-by-a-love-that-would-not-let-go-dream-it-back.webp",
+      "thumbnail": "thumbnails/portrait/45-i-was-dreamed-by-a-love-that-would-not-let-go-dream-it-back.webp",
       "youtubeUrl": "https://www.youtube.com/watch?v=4OA6izMyHVY",
       "source": {
         "status": "placeholder",
@@ -33,7 +29,7 @@
       "orientation": "vertical",
       "durationSeconds": 37,
       "published": "2026-12-23",
-      "thumbnail": "thumbnails/46-bait-bait-we-were-born-as-bait-last-legends-of-earth-pt-1.webp",
+      "thumbnail": "thumbnails/portrait/46-bait-bait-we-were-born-as-bait-last-legends-of-earth-pt-1.webp",
       "youtubeUrl": "https://www.youtube.com/watch?v=IIIvL26Sc9A",
       "source": {
         "status": "placeholder",
@@ -49,7 +45,7 @@
       "orientation": "vertical",
       "durationSeconds": 28,
       "published": "2026-12-20",
-      "thumbnail": "thumbnails/47-all-this-time-i-was-the-captain-dream-it-back.webp",
+      "thumbnail": "thumbnails/portrait/47-all-this-time-i-was-the-captain-dream-it-back.webp",
       "youtubeUrl": "https://www.youtube.com/watch?v=yS132MMm-J0",
       "source": {
         "status": "placeholder",
@@ -65,7 +61,7 @@
       "orientation": "vertical",
       "durationSeconds": 37,
       "published": "2026-12-17",
-      "thumbnail": "thumbnails/48-keshar-never-dies-the-veins-of-elara-music-video-clip.webp",
+      "thumbnail": "thumbnails/portrait/48-keshar-never-dies-the-veins-of-elara-music-video-clip.webp",
       "youtubeUrl": "https://www.youtube.com/watch?v=Jn2gBzAYe2M",
       "source": {
         "status": "placeholder",
@@ -81,7 +77,7 @@
       "orientation": "vertical",
       "durationSeconds": 38,
       "published": "2026-12-14",
-      "thumbnail": "thumbnails/49-we-only-had-to-become-you-the-veins-of-elara-music-video-clip.webp",
+      "thumbnail": "thumbnails/portrait/49-we-only-had-to-become-you-the-veins-of-elara-music-video-clip.webp",
       "youtubeUrl": "https://www.youtube.com/watch?v=ziw6oRWFbvo",
       "source": {
         "status": "placeholder",
@@ -145,7 +141,7 @@
       "orientation": "vertical",
       "durationSeconds": 32,
       "published": "2026-12-11",
-      "thumbnail": "thumbnails/50-the-sun-burned-out-last-legends-of-earth-pt-1-born-as-bait.webp",
+      "thumbnail": "thumbnails/portrait/50-the-sun-burned-out-last-legends-of-earth-pt-1-born-as-bait.webp",
       "youtubeUrl": "https://www.youtube.com/watch?v=42a6wCU2V5s",
       "source": {
         "status": "placeholder",
@@ -761,7 +757,7 @@
       "orientation": "vertical",
       "durationSeconds": 15,
       "published": "2022-02-05",
-      "thumbnail": "thumbnails/51-sinday-shorts.webp",
+      "thumbnail": "thumbnails/portrait/51-sinday-shorts.webp",
       "youtubeUrl": "https://www.youtube.com/watch?v=iHeFlW28ObA",
       "source": {
         "status": "placeholder",
@@ -777,7 +773,7 @@
       "orientation": "vertical",
       "durationSeconds": 19,
       "published": "2022-01-30",
-      "thumbnail": "thumbnails/52-conutry-road-shorts.webp",
+      "thumbnail": "thumbnails/portrait/52-conutry-road-shorts.webp",
       "youtubeUrl": "https://www.youtube.com/watch?v=rOnMe_HDkvE",
       "source": {
         "status": "placeholder",
@@ -809,7 +805,7 @@
       "orientation": "vertical",
       "durationSeconds": 25,
       "published": "2022-01-25",
-      "thumbnail": "thumbnails/53-charcoal-toothpaste-shorts.webp",
+      "thumbnail": "thumbnails/portrait/53-charcoal-toothpaste-shorts.webp",
       "youtubeUrl": "https://www.youtube.com/watch?v=qMtBnl2a24g",
       "source": {
         "status": "placeholder",
@@ -825,7 +821,7 @@
       "orientation": "vertical",
       "durationSeconds": 15,
       "published": "2022-01-25",
-      "thumbnail": "thumbnails/54-jokey-joke-time-shorts.webp",
+      "thumbnail": "thumbnails/portrait/54-jokey-joke-time-shorts.webp",
       "youtubeUrl": "https://www.youtube.com/watch?v=5B_jmyKuGIU",
       "source": {
         "status": "placeholder",
@@ -857,7 +853,7 @@
       "orientation": "vertical",
       "durationSeconds": 41,
       "published": "2022-01-22",
-      "thumbnail": "thumbnails/55-adult-going-through-tunnel-shorts.webp",
+      "thumbnail": "thumbnails/portrait/55-adult-going-through-tunnel-shorts.webp",
       "youtubeUrl": "https://www.youtube.com/watch?v=rQsvF7mq6iU",
       "source": {
         "status": "placeholder",
@@ -873,7 +869,7 @@
       "orientation": "vertical",
       "durationSeconds": 38,
       "published": "2022-01-17",
-      "thumbnail": "thumbnails/56-shortshort-shortshort-shorts-shorts.webp",
+      "thumbnail": "thumbnails/portrait/56-shortshort-shortshort-shorts-shorts.webp",
       "youtubeUrl": "https://www.youtube.com/watch?v=wVZA0D5k2xY",
       "source": {
         "status": "placeholder",
@@ -921,7 +917,7 @@
       "orientation": "vertical",
       "durationSeconds": 15,
       "published": "2013-04-01",
-      "thumbnail": "thumbnails/57-me-drink-orange-juice-backwards-shorts.webp",
+      "thumbnail": "thumbnails/portrait/57-me-drink-orange-juice-backwards-shorts.webp",
       "youtubeUrl": "https://www.youtube.com/watch?v=CKfbqfExqC0",
       "source": {
         "status": "placeholder",

@@ -1,12 +1,16 @@
-# M@ Land Videos
+# Backup video site
 
 Design preview of a free backup video site for [M@ Land](https://www.youtube.com/@handlesareweird).
 
 Made in Osaka
 
+## Change the site name
+
+Change `name` in `site-config.js`. This is the only place needed to rename the website. It updates the home page, watch page, header, footer, and browser titles in English and Japanese. The same file controls the YouTube trailer and the list of public media links.
+
 ## Current preview
 
-Every video currently uses a placeholder source: a public-domain NASA sample from [NASA Orion Resource Reel](https://archive.org/details/NASA-Orion-Resource-Reel), marked as public domain on Internet Archive. Thumbnails are local copies of M@ Land's public YouTube thumbnails, stored in the `thumbnails` folder. Only public videos are listed.
+Every library video currently uses a placeholder source: a public-domain NASA sample from [NASA Orion Resource Reel](https://archive.org/details/NASA-Orion-Resource-Reel), marked as public domain on Internet Archive. Thumbnails are local copies of M@ Land's public YouTube thumbnails, stored in the `thumbnails` folder. Only public videos are listed. The channel trailer at the top of the home page is embedded directly from YouTube.
 
 ## Update the catalog
 
@@ -15,7 +19,7 @@ Edit `videos.json`. No build step is required.
 1. To add a video, copy an existing entry in `videos` and change its fields. Use a unique `id`. Set `category` to `music` or `other`, and `format` to `video` or `short`. Set `orientation` to `horizontal` or `vertical`.
 2. Set `source.url` to the direct Internet Archive MP4 URL and set `source.status` to `ready`. Remove the placeholder `source.note`.
 3. Optionally add `titleJa`, `description`, `descriptionJa`, `tags`, or `series`.
-4. To change the featured videos at the top, edit the two IDs in `featured`. The library displays videos newest first by their `published` date.
+4. The library displays full-length videos and Shorts in separate panels, newest first by their `published` date. Both panels use the same search and filters. On smaller screens, tabs switch between the two groups. For Shorts, use a portrait thumbnail; existing portrait thumbnails are in `thumbnails/portrait`.
 5. For a new video, save its thumbnail in `thumbnails` with an English filename and set `thumbnail` to that relative path, such as `thumbnails/my-video.webp`. Remove any entry and its unused thumbnail to stop showing that video.
 6. Commit and push the change. GitHub Pages publishes the root of the `main` branch.
 

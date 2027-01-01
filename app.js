@@ -1,22 +1,30 @@
 (() => {
   "use strict";
 
+  const site = window.SITE_CONFIG;
+
   const strings = {
     en: {
+      kicker: "Welcome in",
+      heroTitle: "Hi, I'm Mat.",
+      lead: "I make story songs, music videos, games, and little creative experiments. Come in, take a seat, and enjoy something you like.",
+      previewText: "Library videos currently play a public-domain sample while the originals await upload to Internet Archive. The channel trailer plays from YouTube.",
+      trailer: "Channel trailer",
+      trailerLink: "Watch on YouTube ↗",
+      trailerMissing: "The channel trailer isn't available here yet.",
+      socials: "Find me elsewhere",
+      fullLength: "Full-length",
+      panelEmpty: "No matching videos in this section.",
+      otherMatchesFull: "See matching videos in Full-length",
+      otherMatchesShorts: "See matching videos in Shorts",
       skip: "Skip to content",
       preview: "Design preview",
-      previewText: "Placeholder sources: all players currently play a public-domain sample video while the M@ Land videos await upload to Internet Archive.",
-      videos: "Videos",
       navigation: "Main navigation",
       footerNav: "Footer navigation",
       appHouse: "App House",
       backHouse: "Back to App House",
       channel: "M@ Land on YouTube ↗",
-      kicker: "The M@ Land video library",
-      heroSecond: "Videos",
-      lead: "Story songs, music videos, and short creative videos. Watch them here or download a copy to keep.",
       browse: "Browse all videos ↓",
-      featured: "Featured videos",
       catalog: "Video library",
       search: "Search videos",
       searchPlaceholder: "Search videos…",
@@ -56,20 +64,26 @@
       preparing: "Preparing download…"
     },
     ja: {
+      kicker: "ようこそ",
+      heroTitle: "こんにちは、Matです。",
+      lead: "物語のある曲、ミュージックビデオ、ゲーム、小さな創作作品を作っています。ゆっくりお楽しみください。",
+      previewText: "動画ライブラリでは、インターネットアーカイブへのアップロードを待つ間、パブリックドメインのサンプル動画を再生しています。チャンネルトレーラーはYouTubeから再生されます。",
+      trailer: "チャンネルトレーラー",
+      trailerLink: "YouTubeで見る ↗",
+      trailerMissing: "チャンネルトレーラーはまだここで再生できません。",
+      socials: "ほかのページ",
+      fullLength: "通常の動画",
+      panelEmpty: "このセクションに該当する動画はありません。",
+      otherMatchesFull: "通常の動画で検索結果を見る",
+      otherMatchesShorts: "ショート動画で検索結果を見る",
       skip: "コンテンツへ移動",
       preview: "Design preview（デザインプレビュー）",
-      previewText: "M@ Landの動画はまだインターネットアーカイブにアップロードされていません。現在は仮の動画として、パブリックドメインのサンプル動画を再生します。",
-      videos: "動画",
       navigation: "メインナビゲーション",
       footerNav: "フッターナビゲーション",
       appHouse: "App House",
       backHouse: "App Houseに戻る",
       channel: "YouTubeのM@ Land ↗",
-      kicker: "M@ Landの動画ライブラリ",
-      heroSecond: "動画ライブラリ",
-      lead: "物語のある曲、ミュージックビデオ、短いクリエイティブ動画をお楽しみください。ここで視聴したり、ダウンロードして保存したりできます。",
       browse: "すべての動画を見る ↓",
-      featured: "おすすめの動画",
       catalog: "動画ライブラリ",
       search: "動画を検索",
       searchPlaceholder: "動画を検索…",
@@ -114,7 +128,9 @@
   const params = new URLSearchParams(location.search);
   let lang = params.get("lang") === "ja" ? "ja" : "en";
   let data = null;
-  let filter = ["all", "music", "other", "shorts"].includes(params.get("filter")) ? params.get("filter") : "all";
+  let filter = ["all", "music", "other"].includes(params.get("filter")) ? params.get("filter") : "all";
+  let activeTab = params.get("view") === "shorts" || params.get("filter") === "shorts" ? "shorts" : "full";
+  const mobileQuery = window.matchMedia("(max-width: 900px)");
   let query = params.get("q") || "";
   let sort = ["newest", "oldest", "title"].includes(params.get("sort")) ? params.get("sort") : "newest";
 
@@ -168,6 +184,7 @@
     if (query) p.set("q", query);
     if (filter !== "all") p.set("filter", filter);
     if (sort !== "newest") p.set("sort", sort);
+    if (mobileQuery.matches && activeTab === "shorts") p.set("view", "shorts");
     if (lang === "ja") p.set("lang", "ja");
     const qs = p.toString();
     return "index.html" + (qs ? "?" + qs : "") + hash;
@@ -183,6 +200,7 @@
     if (query) p.set("q", query);
     if (filter !== "all") p.set("filter", filter);
     if (sort !== "newest") p.set("sort", sort);
+    if (mobileQuery.matches && activeTab === "shorts") p.set("view", "shorts");
     try { sessionStorage.setItem("mat-land-catalog", p.toString()); } catch {}
   }
 
@@ -216,8 +234,9 @@
   }
 
   function card(v, index = 0) {
-    const a = el("a", "card");
+    const a = el("a", "card" + (v.format === "short" ? " short-card" : ""));
     a.href = watchUrl(v);
+    a.title = titleOf(v);
     const thumb = el("div", "thumb");
     thumb.append(imageFor(v, page === "home" && index < 4));
     const play = el("span", "play", "▶");
@@ -246,7 +265,7 @@
     return String(s || "").normalize("NFKC").toLocaleLowerCase();
   }
 
-  function renderCatalog() {
+  function renderCatalog(preserve = false) {
     const terms = normalize(query).split(/\s+/).filter(Boolean);
     let list = data.videos.filter(v => {
       const haystack = normalize([v.title, v.titleJa, v.series, v.description, v.descriptionJa, ...(v.tags || [])].join(" "));
@@ -270,30 +289,82 @@
     $("#count").textContent = lang === "ja"
       ? data.videos.length + "本中 " + list.length + "本を表示"
       : "Showing " + list.length + " of " + data.videos.length + " videos";
-    $("#grid").replaceChildren(...list.map(card));
+    const groups = {
+      full: list.filter(v => v.format !== "short"),
+      shorts: list.filter(v => v.format === "short")
+    };
+    const previous = {
+      full: preserve ? $("#full-scroll").scrollTop : 0,
+      shorts: preserve ? $("#shorts-scroll").scrollTop : 0
+    };
+    for (const key of ["full", "shorts"]) {
+      const items = groups[key];
+      $("#" + key + "-grid").replaceChildren(...items.map(card));
+      const label = lang === "ja" ? items.length + "本" : items.length + (items.length === 1 ? " video" : " videos");
+      $("#" + key + "-count").textContent = label;
+      $("#tab-" + key + "-count").textContent = String(items.length);
+      $("#" + key + "-empty").hidden = items.length !== 0;
+      $("#" + key + "-scroll").scrollTop = previous[key];
+    }
     $("#empty").hidden = list.length !== 0;
+    $("#library-panels").hidden = list.length === 0;
+    updateTabs();
+  }
+
+  function updateTabs() {
+    if (page !== "home" || !data) return;
+    const mobile = mobileQuery.matches;
+    const cards = {full: $$("#full-grid .card").length, shorts: $$("#shorts-grid .card").length};
+    for (const key of ["full", "shorts"]) {
+      const selected = activeTab === key;
+      const tab = $("#tab-" + key);
+      const panel = $("#" + key + "-panel");
+      tab.setAttribute("aria-selected", String(selected));
+      tab.tabIndex = selected ? 0 : -1;
+      panel.hidden = mobile && !selected;
+      if (mobile) {
+        panel.setAttribute("role", "tabpanel");
+        panel.setAttribute("aria-labelledby", "tab-" + key);
+      } else {
+        panel.removeAttribute("role");
+        panel.setAttribute("aria-labelledby", key + "-title");
+      }
+    }
+    const other = activeTab === "full" ? "shorts" : "full";
+    const hint = $("#other-matches");
+    hint.hidden = !(mobile && cards[activeTab] === 0 && cards[other] > 0);
+    hint.textContent = t(other === "full" ? "otherMatchesFull" : "otherMatchesShorts");
+  }
+
+  function selectTab(key, focus = false) {
+    activeTab = key;
+    updateTabs();
+    syncUrl();
+    if (focus) $("#tab-" + key).focus();
   }
 
   function renderHome() {
-    const featured = (data.featured || []).map(id => data.videos.find(v => v.id === id)).filter(Boolean).slice(0, 3);
-    const chosen = featured.length ? featured : data.videos.slice(0, 3);
-    $("#collage").replaceChildren(...chosen.map((v, i) => {
-      const a = el("a", "collage-item collage-" + (i + 1));
-      a.href = watchUrl(v);
-      const frame = el("div", "collage-frame");
-      frame.append(imageFor(v, true));
-      const p = el("span", "collage-play", "▶");
-      p.setAttribute("aria-hidden", "true");
-      frame.append(p);
-      const caption = el("span", "collage-title", titleOf(v));
-      if (titleOf(v).includes(" | ")) {
-        const parts = titleOf(v).split(" | ");
-        caption.replaceChildren(el("span", "caption-part", parts[0]), el("span", "caption-separator", " | "), el("span", "caption-part", parts.slice(1).join(" | ")));
+    const screen = $("#trailer-screen");
+    const youtubeId = site.trailerYouTubeId || "";
+    if (/^[A-Za-z0-9_-]{11}$/.test(youtubeId)) {
+      let frame = $("#trailer-frame", screen);
+      if (!frame) {
+        frame = el("iframe");
+        frame.id = "trailer-frame";
+        frame.src = "https://www.youtube-nocookie.com/embed/" + youtubeId + "?rel=0&playsinline=1";
+        frame.allow = "accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share";
+        frame.allowFullscreen = true;
+        frame.referrerPolicy = "strict-origin-when-cross-origin";
+        frame.loading = "eager";
+        screen.replaceChildren(frame);
       }
-      a.append(frame, caption);
-      return a;
-    }));
-    renderCatalog();
+      frame.title = t("trailer") + " — M@ Land";
+      $("#trailer-link").href = "https://www.youtube.com/watch?v=" + youtubeId;
+    } else {
+      screen.replaceChildren(el("p", "trailer-missing", t("trailerMissing")));
+      $("#trailer-link").hidden = true;
+    }
+    renderCatalog(true);
   }
 
   function filename(v) {
@@ -466,11 +537,12 @@
     section.append(grid);
 
     root.replaceChildren(main, pager, section);
-    document.title = titleOf(v) + " | M@ Land Videos";
+    document.title = titleOf(v) + " | " + site.name;
   }
 
   function translate() {
     document.documentElement.lang = lang;
+    $$("[data-site-name]").forEach(n => n.textContent = site.name);
     $$("[data-i18n]").forEach(n => n.textContent = t(n.dataset.i18n));
     $$("[data-i18n-aria]").forEach(n => n.setAttribute("aria-label", t(n.dataset.i18nAria)));
     $$("[data-i18n-placeholder]").forEach(n => n.placeholder = t(n.dataset.i18nPlaceholder));
@@ -480,7 +552,7 @@
       b.setAttribute("aria-pressed", String(active));
     });
     $$("[data-link=home]").forEach(a => a.href = "index.html" + (lang === "ja" ? "?lang=ja" : ""));
-    if (page === "home") document.title = lang === "ja" ? "M@ Land 動画" : "M@ Land Videos";
+    if (page === "home") document.title = site.name;
   }
 
   $$("[data-lang]").forEach(b => b.addEventListener("click", () => {
@@ -496,6 +568,18 @@
 
   async function init() {
     translate();
+    if (page === "home") {
+      $("#social-list").replaceChildren(...site.links.filter(link => safeUrl(link.url)).map(link => {
+        const a = el("a", "social-link");
+        a.href = safeUrl(link.url);
+        a.target = "_blank";
+        a.rel = "noopener";
+        const arrow = el("span", "social-arrow", "↗");
+        arrow.setAttribute("aria-hidden", "true");
+        a.append(el("span", "", link.label), arrow);
+        return a;
+      }));
+    }
     try {
       const response = await fetch("videos.json", {cache:"no-cache"});
       if (!response.ok) throw new Error("Catalog unavailable");
@@ -541,6 +625,22 @@
         renderCatalog(); syncUrl();
         search.focus();
       });
+      $$("[data-tab]").forEach((tab, i, tabs) => {
+        tab.addEventListener("click", () => selectTab(tab.dataset.tab));
+        tab.addEventListener("keydown", event => {
+          let next = null;
+          if (event.key === "ArrowRight") next = (i + 1) % tabs.length;
+          if (event.key === "ArrowLeft") next = (i - 1 + tabs.length) % tabs.length;
+          if (event.key === "Home") next = 0;
+          if (event.key === "End") next = tabs.length - 1;
+          if (next !== null) {
+            event.preventDefault();
+            selectTab(tabs[next].dataset.tab, true);
+          }
+        });
+      });
+      $("#other-matches").addEventListener("click", () => selectTab(activeTab === "full" ? "shorts" : "full", true));
+      mobileQuery.addEventListener("change", updateTabs);
       saveCatalog();
       renderHome();
     } else {
