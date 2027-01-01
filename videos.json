@@ -539,70 +539,6 @@
       }
     },
     {
-      "id": "i4xeRi3gxFw",
-      "title": "Eighty-Six Billion Stars - OFFICIAL MUSIC VIDEO",
-      "category": "music",
-      "format": "video",
-      "orientation": "horizontal",
-      "durationSeconds": 192,
-      "published": "2026-11-07",
-      "thumbnail": "thumbnails/28-eighty-six-billion-stars-official-music-video.webp",
-      "youtubeUrl": "https://www.youtube.com/watch?v=i4xeRi3gxFw",
-      "source": {
-        "status": "placeholder",
-        "note": "PLACEHOLDER: public-domain NASA sample. Replace with this video's Internet Archive MP4.",
-        "url": "https://archive.org/download/NASA-Orion-Resource-Reel/3_8_17_CPAS_1080pH26420Mbps.mp4"
-      }
-    },
-    {
-      "id": "XKzgzY8Wi1E",
-      "title": "Red Light, Teal Light - OFFICIAL MUSIC VIDEO",
-      "category": "music",
-      "format": "video",
-      "orientation": "horizontal",
-      "durationSeconds": 237,
-      "published": "2026-11-07",
-      "thumbnail": "thumbnails/29-red-light-teal-light-official-music-video.webp",
-      "youtubeUrl": "https://www.youtube.com/watch?v=XKzgzY8Wi1E",
-      "source": {
-        "status": "placeholder",
-        "note": "PLACEHOLDER: public-domain NASA sample. Replace with this video's Internet Archive MP4.",
-        "url": "https://archive.org/download/NASA-Orion-Resource-Reel/3_8_17_CPAS_1080pH26420Mbps.mp4"
-      }
-    },
-    {
-      "id": "qk8CvBfBiLw",
-      "title": "REWIND - OFFICIAL MUSIC VIDEO",
-      "category": "music",
-      "format": "video",
-      "orientation": "horizontal",
-      "durationSeconds": 264,
-      "published": "2026-11-07",
-      "thumbnail": "thumbnails/30-rewind-official-music-video.webp",
-      "youtubeUrl": "https://www.youtube.com/watch?v=qk8CvBfBiLw",
-      "source": {
-        "status": "placeholder",
-        "note": "PLACEHOLDER: public-domain NASA sample. Replace with this video's Internet Archive MP4.",
-        "url": "https://archive.org/download/NASA-Orion-Resource-Reel/3_8_17_CPAS_1080pH26420Mbps.mp4"
-      }
-    },
-    {
-      "id": "MUeDv6aYs88",
-      "title": "Is It a Transformer? - OFFICIAL MUSIC VIDEO",
-      "category": "music",
-      "format": "video",
-      "orientation": "horizontal",
-      "durationSeconds": 235,
-      "published": "2026-11-07",
-      "thumbnail": "thumbnails/31-is-it-a-transformer-official-music-video.webp",
-      "youtubeUrl": "https://www.youtube.com/watch?v=MUeDv6aYs88",
-      "source": {
-        "status": "placeholder",
-        "note": "PLACEHOLDER: public-domain NASA sample. Replace with this video's Internet Archive MP4.",
-        "url": "https://archive.org/download/NASA-Orion-Resource-Reel/3_8_17_CPAS_1080pH26420Mbps.mp4"
-      }
-    },
-    {
       "id": "x8-wiqVTCVU",
       "title": "Miss You, Love You, Mwah! v1 - OFFICIAL MUSIC VIDEO",
       "category": "music",
@@ -686,22 +622,6 @@
       "series": "Bot Family Sitcom"
     },
     {
-      "id": "_FTMhHkw0Oo",
-      "title": "The Slowest Nerve | AI Short Film (Flick AI Film Festival)",
-      "category": "other",
-      "format": "video",
-      "orientation": "horizontal",
-      "durationSeconds": 149,
-      "published": "2026-10-17",
-      "thumbnail": "thumbnails/37-the-slowest-nerve-ai-short-film-flick-ai-film-festival.webp",
-      "youtubeUrl": "https://www.youtube.com/watch?v=_FTMhHkw0Oo",
-      "source": {
-        "status": "placeholder",
-        "note": "PLACEHOLDER: public-domain NASA sample. Replace with this video's Internet Archive MP4.",
-        "url": "https://archive.org/download/NASA-Orion-Resource-Reel/3_8_17_CPAS_1080pH26420Mbps.mp4"
-      }
-    },
-    {
       "id": "4Va8Bd3mWnw",
       "title": "The Hugging Face Attack: The Complete Story",
       "category": "other",
@@ -782,54 +702,6 @@
       }
     },
     {
-      "id": "5HJyA-ufr0U",
-      "title": "Channel Trailer",
-      "category": "other",
-      "format": "video",
-      "orientation": "horizontal",
-      "durationSeconds": 83,
-      "published": "2022-01-25",
-      "thumbnail": "thumbnails/41-channel-trailer.webp",
-      "youtubeUrl": "https://www.youtube.com/watch?v=5HJyA-ufr0U",
-      "source": {
-        "status": "placeholder",
-        "note": "PLACEHOLDER: public-domain NASA sample. Replace with this video's Internet Archive MP4.",
-        "url": "https://archive.org/download/NASA-Orion-Resource-Reel/3_8_17_CPAS_1080pH26420Mbps.mp4"
-      }
-    },
-    {
-      "id": "qMtBnl2a24g",
-      "title": "Charcoal Toothpaste #shorts",
-      "category": "other",
-      "format": "short",
-      "orientation": "vertical",
-      "durationSeconds": 25,
-      "published": "2022-01-25",
-      "thumbnail": "thumbnails/portrait/53-charcoal-toothpaste-shorts.webp",
-      "youtubeUrl": "https://www.youtube.com/watch?v=qMtBnl2a24g",
-      "source": {
-        "status": "placeholder",
-        "note": "PLACEHOLDER: public-domain NASA sample. Replace with this video's Internet Archive MP4.",
-        "url": "https://archive.org/download/NASA-Orion-Resource-Reel/3_8_17_CPAS_1080pH26420Mbps.mp4"
-      }
-    },
-    {
-      "id": "5B_jmyKuGIU",
-      "title": "Jokey Joke Time #shorts",
-      "category": "other",
-      "format": "short",
-      "orientation": "vertical",
-      "durationSeconds": 15,
-      "published": "2022-01-25",
-      "thumbnail": "thumbnails/portrait/54-jokey-joke-time-shorts.webp",
-      "youtubeUrl": "https://www.youtube.com/watch?v=5B_jmyKuGIU",
-      "source": {
-        "status": "placeholder",
-        "note": "PLACEHOLDER: public-domain NASA sample. Replace with this video's Internet Archive MP4.",
-        "url": "https://archive.org/download/NASA-Orion-Resource-Reel/3_8_17_CPAS_1080pH26420Mbps.mp4"
-      }
-    },
-    {
       "id": "tQ37OrAqnGY",
       "title": "How to auto translate subtitles in Youtube",
       "category": "other",
@@ -846,22 +718,6 @@
       }
     },
     {
-      "id": "rQsvF7mq6iU",
-      "title": "Adult Going Through Tunnel #shorts",
-      "category": "other",
-      "format": "short",
-      "orientation": "vertical",
-      "durationSeconds": 41,
-      "published": "2022-01-22",
-      "thumbnail": "thumbnails/portrait/55-adult-going-through-tunnel-shorts.webp",
-      "youtubeUrl": "https://www.youtube.com/watch?v=rQsvF7mq6iU",
-      "source": {
-        "status": "placeholder",
-        "note": "PLACEHOLDER: public-domain NASA sample. Replace with this video's Internet Archive MP4.",
-        "url": "https://archive.org/download/NASA-Orion-Resource-Reel/3_8_17_CPAS_1080pH26420Mbps.mp4"
-      }
-    },
-    {
       "id": "wVZA0D5k2xY",
       "title": "Shortshort shortshort shorts! #shorts",
       "category": "other",
@@ -871,54 +727,6 @@
       "published": "2022-01-17",
       "thumbnail": "thumbnails/portrait/56-shortshort-shortshort-shorts-shorts.webp",
       "youtubeUrl": "https://www.youtube.com/watch?v=wVZA0D5k2xY",
-      "source": {
-        "status": "placeholder",
-        "note": "PLACEHOLDER: public-domain NASA sample. Replace with this video's Internet Archive MP4.",
-        "url": "https://archive.org/download/NASA-Orion-Resource-Reel/3_8_17_CPAS_1080pH26420Mbps.mp4"
-      }
-    },
-    {
-      "id": "rhqtlIc-u7E",
-      "title": "A Mostly Successful First Vlog In My Own Most Humble Opinion",
-      "category": "other",
-      "format": "video",
-      "orientation": "horizontal",
-      "durationSeconds": 115,
-      "published": "2017-06-10",
-      "thumbnail": "thumbnails/43-a-mostly-successful-first-vlog-in-my-own-most-humble-opinion.webp",
-      "youtubeUrl": "https://www.youtube.com/watch?v=rhqtlIc-u7E",
-      "source": {
-        "status": "placeholder",
-        "note": "PLACEHOLDER: public-domain NASA sample. Replace with this video's Internet Archive MP4.",
-        "url": "https://archive.org/download/NASA-Orion-Resource-Reel/3_8_17_CPAS_1080pH26420Mbps.mp4"
-      }
-    },
-    {
-      "id": "03t7lIw54fc",
-      "title": "Basic Ubuntu-Windows Dual Boot Installation Procedure",
-      "category": "other",
-      "format": "video",
-      "orientation": "horizontal",
-      "durationSeconds": 686,
-      "published": "2017-03-04",
-      "thumbnail": "thumbnails/44-basic-ubuntu-windows-dual-boot-installation-procedure.webp",
-      "youtubeUrl": "https://www.youtube.com/watch?v=03t7lIw54fc",
-      "source": {
-        "status": "placeholder",
-        "note": "PLACEHOLDER: public-domain NASA sample. Replace with this video's Internet Archive MP4.",
-        "url": "https://archive.org/download/NASA-Orion-Resource-Reel/3_8_17_CPAS_1080pH26420Mbps.mp4"
-      }
-    },
-    {
-      "id": "CKfbqfExqC0",
-      "title": "Me drink orange juice backwards #shorts",
-      "category": "other",
-      "format": "short",
-      "orientation": "vertical",
-      "durationSeconds": 15,
-      "published": "2013-04-01",
-      "thumbnail": "thumbnails/portrait/57-me-drink-orange-juice-backwards-shorts.webp",
-      "youtubeUrl": "https://www.youtube.com/watch?v=CKfbqfExqC0",
       "source": {
         "status": "placeholder",
         "note": "PLACEHOLDER: public-domain NASA sample. Replace with this video's Internet Archive MP4.",
